@@ -1,7 +1,9 @@
 _I do not remember what this record is for_  
 _Perhaps useful for NEWS-KEYWORDS-VECTORS_  
-_Perhaps need the Language Model(my.model) first_  
+_Perhaps need the Language Model(my.model) first, which I upload in word2vec_zh rep_  
+_https://github.com/navallo/word2vec_zh_  
 
+## TODO  
 ### Find you News and imgs  
 
 ### TO move selected News and imgs in to a folder (Optional)  
