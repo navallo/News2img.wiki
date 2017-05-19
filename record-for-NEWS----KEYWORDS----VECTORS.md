@@ -1,5 +1,5 @@
 _I do not remember what this record is for_  
-_Perhaps useful for NEWS-KEYWORDS-VECTORS_  
+_Perhaps useful for NEWS -> KEYWORDS -> VECTORS_  
 _Prerequisite: Language Model(my.model), which I upload in word2vec_zh rep_  
 _https://github.com/navallo/word2vec_zh_  
 
