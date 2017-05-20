@@ -1,4 +1,4 @@
-### About improvement  
+## About improvement  
 按难度排序  
 1，扩大训练集，训练神经网络和语言模型：初赛训练集有10w，我只用了1w，据说复赛数据更多  
 2，在最终预测前添加OCR  
@@ -9,6 +9,24 @@
 6，改架构，一种可能的方式是先分类，比如分成照片/插画/表格等，再拿inception之类的训练
 
 
-### Protocol
+## Protocols  
 
-[NEWS -> KEYWORDS -> VECTORS](https://github.com/navallo/News2img/wiki/record-for-NEWS-2-KEYWORDS-2-VECTORS)
+### TO get the keyword  
+_Prerequisite: News data_  
+**NEED modify PATH**  
+`(tensorflow2) navallo@navallo-P65xRP:~/Documents/CODE/20170314sohu$ python getkeywords.py /home/navallo/Documents/DATA/1000sohudata/News_info_train/`  
+GET all_keywords_1000.txt  
+
+
+### TO get Language Model (my.model)
+_Prerequisite: News data_  
+read the README.md in [word2vec_zh](https://github.com/navallo/word2vec_zh), run model.py  
+GET my.model  
+
+
+### TO keyword2vector  
+_Prerequisite: Language Model (my.model), which I have upload one in [word2vec_zh](https://github.com/navallo/word2vec_zh) rep; 
+ Keywords.txt_  
+**NEED modify PATH**  
+`navallo@navallo-P65xRP:~/Documents/word2vec_zh-master$ python keyword2vector.py`  
+GET all_vectors_1000.txt  
