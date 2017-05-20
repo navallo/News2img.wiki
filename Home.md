@@ -26,13 +26,23 @@ read the README.md in [word2vec_zh](https://github.com/navallo/word2vec_zh), run
 GET my.model  
 
 
-### keyword2vector  
+### keyword -> vector  
 _Prerequisite: Language Model (my.model), which I have upload one in [word2vec_zh](https://github.com/navallo/word2vec_zh) rep; 
  Keywords.txt_  
 `navallo@navallo-P65xRP:~/Documents/word2vec_zh-master$ python keyword2vector.py`  
 GET all_vectors_1000.txt  
 
-### img2vector  
+### img -> vector  
 _Prerequisite: Img data; minimal_graph.proto_  
 `(tensorflow2) navallo@navallo-P65xRP:~/Documents/CODE/20170327so$ python ~/Documents/CODE/20170327so/img2vector.py`  
 GET img_vectors_1000.txt  
+
+### get Inception Model (minimal_graph.proto)
+_Prerequisite: checkpoints_  
+run convert_checkpoint_to_pb.py  
+GET minimal_graph.proto  
+
+### Final Prediction  
+_Prerequisite: img_vectors.txt; text_vectors.txt_  
+run final_prediction.py  
+GET final_prediction.txt  
