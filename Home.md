@@ -37,6 +37,10 @@ _Prerequisite: Img data; minimal_graph.proto_
 `(tensorflow2) navallo@navallo-P65xRP:~/Documents/CODE/20170327so$ python ~/Documents/CODE/20170327so/img2vector.py`  
 GET img_vectors_1000.txt  
 
+### to trian  
+过程繁琐..
+GET checkpoints  
+
 ### get Inception Model (minimal_graph.proto)
 _Prerequisite: checkpoints_  
 run convert_checkpoint_to_pb.py  
