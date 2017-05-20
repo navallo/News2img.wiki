@@ -38,7 +38,7 @@ _Prerequisite: Img data; minimal_graph.proto_
 GET img_vectors_1000.txt  
 
 ### to trian  
-过程繁琐..  
+过程繁琐先别管了...  
 GET checkpoints  
 
 ### get Inception Model (minimal_graph.proto)
