@@ -22,7 +22,7 @@ GET all_keywords_1000.txt
 
 ### get Language Model (my.model)
 _Prerequisite: News data_  
-read the README.md in [word2vec_zh](https://github.com/navallo/word2vec_zh), run model.py  
+read the README.md in [word2vec_zh](https://github.com/navallo/word2vec_zh), `run model.py`  
 GET my.model  
 
 
@@ -43,10 +43,10 @@ GET checkpoints
 
 ### get Inception Model (minimal_graph.proto)
 _Prerequisite: checkpoints_  
-run convert_checkpoint_to_pb.py  
+`run convert_checkpoint_to_pb.py`  
 GET minimal_graph.proto  
 
 ### Final Prediction  
 _Prerequisite: img_vectors.txt; text_vectors.txt_  
-run final_prediction.py  
+`run final_prediction.py`  
 GET final_prediction.txt  
