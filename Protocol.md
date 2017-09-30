@@ -1,4 +1,4 @@
-## Protocols  
+## To Run  
 这里是没有先后顺序，每个部分独立完成某个功能，一般Prerequisite都是脚本里有路径的东西，所以，运行之前，先看程序里面的路径  
 另外如果报错最可能是python2/3问题，一般前面写了tensorflow2都用python2运行，其他用python3  
 经验表明大多都是python2  
